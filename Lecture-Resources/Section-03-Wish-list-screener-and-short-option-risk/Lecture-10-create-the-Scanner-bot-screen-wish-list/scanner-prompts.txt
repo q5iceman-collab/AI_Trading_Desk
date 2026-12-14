@@ -1,0 +1,11 @@
+This file is only for copy-paste. Follow the steps in the Resource Guide PDF in this folder.
+
+Questions to ask Scanner: Create the Scanner bot and screen a wish list
+Paste this into Scanner's chat in the Grok Bot app.
+Quotes: Alpaca indicative options feed and IEX stock quotes, saved Fri 20 Nov 2026. Samples for learning, never tips. 31 Dec 2026 is 41 days from the quote date.
+
+1. Screen this wish list: SPY, QQQ, AAPL. Use only these Friday 20 November 2026 numbers (Alpaca indicative options feed; IEX stock quotes). Search-window listed contracts: QQQ 2,468, SPY 2,352, AAPL 830. 31 Dec 2026 is 41 days out. Near-the-money calls: QQQ 615 bid 30.00 ask 30.06 IV 33.56% open interest 500; SPY 694 bid 25.56 ask 25.68 IV 28.74% open interest 30; AAPL 345 bid 11.50 ask 13.80 IV 26.29% open interest 34. Stock quotes: SPY last 693.89 bid 671.14 ask 714.05 (flag: not a normal after-hours market); QQQ last 614.80 bid 614.74 ask 614.81 (tight); AAPL last 343.40 bid 328.19 ask missing (flag). Rank a short evidenced list. Flag bad quotes. Do not invent numbers. This is not a trade. Paper only. Keep it short.
+
+Expected in the reply (for your check, not a script the bot must copy word for word): a short ranked list with QQQ first; listed contracts 2,468 / 2,352 / 830; open interest 500 / 30 / 34 on the 31 Dec near-the-money calls; widths 0.06 / 0.12 / 2.30; IV 33.56% / 28.74% / 26.29%; flags on SPY's wide after-hours stock quote (671.14 / 714.05, use last 693.89) and Apple's missing stock ask; QQQ's after-hours stock quote still tight; a clear "not a trade" / paper-only line.
+
+Educational content only. Not financial advice. Scanner never places orders.

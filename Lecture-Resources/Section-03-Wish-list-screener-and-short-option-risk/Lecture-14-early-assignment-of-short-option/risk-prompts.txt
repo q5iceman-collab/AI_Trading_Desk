@@ -1,0 +1,12 @@
+Risk, walk the reserved put
+==========================
+Paste into Risk's own chat.
+
+Walk assignment on this paper short put, using only these Friday 20 November 2026 numbers (Alpaca indicative feed). AAPL last 343.40. Short 1 AAPL 31 Dec 2026 330 put, cash-secured, $33,000 reserved of $100,000 paper cash. 31 Dec 2026 is 41 days out. 24 Dec 2026 is 34 days out. The mid is an estimate, not a fill. This is a paper plan on the desk, not a fill, and no order is sent. Explain: (1) assignment at expiry if AAPL is below 330 — buy 100 shares at 330 for $33,000, already reserved; (2) early assignment, possible any business day before expiry; (3) what Risk must date on the event calendar. Do not invent an ex-dividend date or holiday hours. Do not invent numbers. This is not a trade. Paper only. Never place orders. Keep it short.
+
+
+Risk, date the risks and the rule
+=================================
+Paste into Risk's own chat. Do not call this "prompt two" in the lesson.
+
+Check the assignment review on the same paper 330 short put (Friday 20 November 2026 numbers, Alpaca indicative feed). Date expiry, early assignment, pin risk near 330 into expiry, and weekend or holiday risk around 24 Dec 2026 (34 days) and 31 Dec 2026 (41 days). Note that Alpaca paper may update positions quickly, but assignment activity may appear the next day, and early assignment in the simulator is not a live-market guarantee. Contrast: a short 355 call with 0 shares, if assigned, must sell 100 shares at 355 and would be short stock — that unreserved call was already vetoed. Give a short review rule for any short option before expiry (close, roll, or confirm the reserve). Do not invent dates or numbers. This is not a trade. Paper only. Never place orders. Keep it short.

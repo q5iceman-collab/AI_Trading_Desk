@@ -1,0 +1,13 @@
+This file is only for copy-paste. Follow the steps in the Resource Guide PDF in this folder.
+
+Questions to ask Research: Put options on the chain and the long-put risk graph
+Paste each one into Research's chat in the Grok Bot app, one at a time.
+Quotes: Alpaca indicative feed, saved Fri 20 Nov 2026. Samples for learning, never tips.
+
+1. What is a put option? Explain it simply, using the house idea. Keep it short.
+
+2. I bought the AAPL 340 put for 31 Dec at the 12.51 ask. AAPL is 343.40 (Alpaca indicative feed, Fri 20 Nov 2026). What's my max loss and my breakeven at expiry? Keep it short.
+
+3. Scenario, not a forecast: AAPL closes at 350 on 31 Dec. What's the put worth and what's my result? Keep it short.
+
+Educational content only. Not financial advice. Research never places orders.

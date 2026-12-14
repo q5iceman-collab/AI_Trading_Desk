@@ -1,0 +1,11 @@
+This file is only for copy-paste. Follow the steps in the Resource Guide PDF in this folder.
+
+Questions to ask Strategy: Create the Strategy bot: four basic long and short setups
+Paste this into Strategy's chat in the Grok Bot app.
+Quotes: Alpaca indicative options feed, saved Fri 20 Nov 2026. Samples for learning, never tips. 31 Dec 2026 is 41 days from the quote date.
+
+1. Recap these four paper setups on the risk graph, using only these Friday 20 November 2026 numbers (Alpaca indicative feed). AAPL last 343.40. 31 Dec 2026 is 41 days out. Long 345 call, bid 11.50 ask 13.80 (max loss $1,380). Long 340 put, bid 10.40 ask 12.51 (max loss $1,251). Short 330 put, bid 6.98 ask 9.32 mid 8.15 (about $815 credit; assignment would mean buying 100 shares at 330 = $33,000; the market is wide; cash is not reserved). Short 355 call, bid 7.15 ask 8.67 mid 7.91 (about $791 credit; no shares; loss has no floor). Mark any short that is not reserved or defined-risk as wait. Do not invent numbers. This is not a trade. Paper only. Never place orders. Keep it short.
+
+Expected in the reply (for your check, not a script the bot must copy word for word): a recap of all four setups with those numbers; both shorts clearly marked wait / not reserved / not defined-risk; the $33,000 short-put obligation and the no-floor short call; a clear "not a trade" / paper-only line. Do not send this prompt to Risk or to any other bot.
+
+Educational content only. Not financial advice. Strategy never places orders.

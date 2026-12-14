@@ -1,0 +1,11 @@
+This file is only for copy-paste. Follow the steps in the Resource Guide PDF in this folder.
+
+Questions to ask Risk: Create the Risk bot and learn the Greeks from a veto
+Paste this into Risk's chat in the Grok Bot app.
+Quotes: Alpaca indicative feed, saved Fri 20 Nov 2026. Samples for learning, never tips.
+
+1. Check this paper idea: long 1 AAPL 355 call for 31 Dec 2026. Bid 7.15, ask 8.67, AAPL 343.40. Delta 0.4012, gamma 0.0133, theta -0.1544, vega 0.4414 (Alpaca indicative feed, Fri 20 Nov 2026). Pass or veto, and explain with the Greeks. If you veto, say what would pass, in plain words. Keep it short.
+
+Expected in the reply (for your check, not a script the bot must copy word for word): a veto; breakeven at the ask 363.67 (about 5.9% above 343.40 in 41 days); theta about $15.44 a day; spread 1.52 wide on a mid of 7.91; what would pass: a trade whose worst case is set and smaller, or wait for a tighter quote.
+
+Educational content only. Not financial advice. Risk never places orders.

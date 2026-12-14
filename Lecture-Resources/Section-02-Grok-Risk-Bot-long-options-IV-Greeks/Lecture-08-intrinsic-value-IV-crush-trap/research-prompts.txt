@@ -1,0 +1,13 @@
+This file is only for copy-paste. Follow the steps in the Resource Guide PDF in this folder.
+
+Questions to ask Research: Intrinsic value, IV and the IV-crush trap
+Paste each one into Research's chat in the Grok Bot app, one at a time.
+Quotes: Alpaca indicative feed, saved Fri 20 Nov 2026. Samples for learning, never tips.
+
+1. Split the AAPL 340 call for 31 Dec into intrinsic and extrinsic value. Bid 14.46, ask 16.81, AAPL 343.40 (Alpaca indicative feed, Fri 20 Nov 2026). Use the mid. Keep it short.
+
+2. Does this feed give IV rank? Compare IV on the AAPL 345 call: 26.97% for 24 Dec and 26.29% for 31 Dec (Alpaca indicative feed, Fri 20 Nov 2026). Keep it short.
+
+3. Scenario, not a forecast: IV on the AAPL 345 call for 31 Dec falls 5 points and AAPL doesn't move. Vega is 0.4536. About how much does one contract lose? Keep it short.
+
+Educational content only. Not financial advice. Research never places orders.

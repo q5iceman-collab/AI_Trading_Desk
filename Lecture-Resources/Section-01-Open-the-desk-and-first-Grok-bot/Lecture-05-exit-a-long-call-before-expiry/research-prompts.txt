@@ -1,0 +1,15 @@
+This file is only for copy-paste. Follow the steps in the Resource Guide PDF in this folder.
+
+Questions to ask Research: Exit a long call before expiry
+Paste each one into Research's chat in the Grok Bot app, one at a time.
+Quotes: Alpaca indicative feed, saved Fri 20 Nov 2026. Samples for learning, never tips.
+
+1. If I bought the AAPL 345 call for 31 Dec at the ask, how do I exit before expiry? Keep it short.
+
+2. I paid the 13.80 ask. The bid now is 11.50 (Alpaca indicative feed, Fri 20 Nov 2026). What do I get back if I sell to close right away, and what's the gap? Use only these quotes. Keep it short.
+
+3. What is it worth if I hold to 31 Dec, and what happens if it's in the money at expiry? Keep it short.
+
+4. Give me a short exit checklist.
+
+Educational content only. Not financial advice. Research never places orders.

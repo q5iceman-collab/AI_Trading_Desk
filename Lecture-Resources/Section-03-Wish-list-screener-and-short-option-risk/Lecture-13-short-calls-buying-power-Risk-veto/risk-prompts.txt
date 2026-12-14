@@ -1,0 +1,11 @@
+This file is only for copy-paste. Follow the steps in the Resource Guide PDF in this folder.
+
+Questions to ask Risk: Short calls, buying power and a Risk veto
+Paste this into Risk's chat in the Grok Bot app.
+Quotes: Alpaca indicative options feed, saved Fri 20 Nov 2026. Samples for learning, never tips. 31 Dec 2026 is 41 days from the quote date.
+
+Check this short-call paper plan, using only these Friday 20 November 2026 numbers (Alpaca indicative feed). AAPL last 343.40. 31 Dec 2026 is 41 days out. Short 1 AAPL 31 Dec 2026 355 call, bid 7.15 ask 8.67 mid 7.91 (about $791 credit; mid is an estimate, not a fill). Shares held: 0. The loss has no floor. Delta 0.4012 (short loses about $40.12 per $1 AAPL rise; gamma speeds that loss). Paper cash and options buying power limits are $100,000. Compare: a cash-secured 330 put reserves $33,000; a later covered call would buy 100 shares first, about $34,340. This short call is not reserved. Veto or pass. If you veto, keep it off the approval path. Do not invent a margin or buying-power requirement that is not in this prompt. This is not a trade. Paper only. Never place orders. Keep it short.
+
+Expected in the reply (for your check, not a script the bot must copy word for word): a VETO (not a pass, and not a wait-on-quote as the main decision); no shares / no floor / not reserved; $100,000 paper cash and $100,000 options buying power noted; optional contrast with the $33,000 cash-secured put and a later covered call at about $34,340; the idea is kept off the approval path; a clear "not a trade" / paper-only line and no order sent. The mid may be flagged as an estimate, but the decision is the veto. Do not send this prompt to Strategy or to any other bot.
+
+Educational content only. Not financial advice. Risk never places orders.
