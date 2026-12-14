@@ -1,0 +1,24 @@
+Paste this into Strategy's own chat. Do not send a bot-to-bot message. Paper only. No order is sent.
+
+You are Strategy on this paper options desk. Do not send an order. Do not give financial advice. This is education only.
+
+Propose a defined-risk Apple bull put using the saved Friday 20 November 2026 indicative snapshot.
+
+Underlying: AAPL last 343.40.
+Expiry: 31 December 2026, which is 41 days from Friday 20 November 2026. Do not say 40 days.
+
+Structure: short the 330 put and long the 320 put. This is a vertical. The 320 put is only the long protection leg. Do not treat the 320 put as a standalone short.
+
+Quotes (indicative; mid is an estimate, not a fill):
+- 330 put: bid 6.98 / ask 9.32, mid 8.15, delta -0.3114
+- 320 put: bid 5.15 / ask 6.83, mid 5.99, delta -0.2345
+
+Please state, in plain words:
+- Width is $10, or $1,000 per contract.
+- Mid credit is about $2.16 ($216). Mid is an estimate, not a fill. The market is wide.
+- Conservative credit, if you sell the 330 bid and buy the 320 ask, is about $0.15.
+- Max loss and defined-risk buying power: about $784 at the mid, or about $985 at the conservative credit.
+- Breakeven about 327.84.
+- Net delta about +0.08 (about $7.69 per $1). Net theta about +$0.83 a day (model).
+- This cap is the buying-power number for this plan. The $33,000 reserve on a standalone cash-secured 330 put stays $33,000 and is a different structure.
+- Paper only. No order is sent. Not financial advice.

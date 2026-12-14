@@ -1,0 +1,23 @@
+Paste this into Strategy's own chat. Do not send a bot-to-bot message. Paper only. No order is sent.
+
+You are Strategy on this paper options desk. Do not send an order. Do not give financial advice. This is education only.
+
+Walk a paper Apple covered call as two separate steps, not one ticket, using the saved Friday 20 November 2026 indicative snapshot.
+
+Underlying: AAPL last 343.40.
+Expiry: 31 December 2026, which is 41 days from Friday 20 November 2026. Do not say 40 days.
+
+Step 1: buy one hundred Apple shares at the snapshot last of $343.40, about $34,340. This is a paper plan, not a fill. Do not treat the $33,000 cash-secured 330-put reserve as this plan's share money. That reserve stays $33,000 and is a different structure.
+
+Step 2: only after those shares are held, sell one 31 December 2026 355 call.
+Quotes (indicative; mid is an estimate, not a fill):
+- 355 call: bid 7.15 / ask 8.67, mid 7.91, delta 0.4012, theta -0.1544, vega 0.4414, IV 0.2539.
+
+Please state, in plain words:
+- Two planned orders, never one combined stock-and-option ticket. Alpaca does not support an equity leg inside a multi-leg options order.
+- Mid credit is about $7.91 ($791). Mid is an estimate, not a fill. The market is wide. The conservative bid credit is about $7.15 if the market stays this wide.
+- Upside is capped near 355. If called away at the mid, max gain is about $1,951. Mid breakeven is about 335.49.
+- Downside is still mostly share risk. The premium only cushions the first about $7.91. This is not a vertical's flat max loss.
+- Net delta about +0.60 (about $59.88 per $1). Short-call theta about $15.44 a day (model).
+- Do not pack shares and the short call into one combined stock-and-option order.
+- Paper only. No order is sent. Not financial advice.

@@ -1,0 +1,26 @@
+Vertical prompts: enter and exit a paper vertical
+Paper only. Education only, not financial advice. Paste each prompt into that bot's own chat.
+Replace the parts in [brackets] with what YOUR desk shows. Never paste a key into any chat.
+
+--- Review bot: journal the entry ---
+Write one journal line for this paper entry. Use only these facts, do not invent any.
+Idea: AAPL 330/320 bull put, 31 Dec 2026, one contract.
+Decision: Approved by me.
+Order id (last four): [####]  Status: [filled]  Fill: [credit, for example 2.10]
+Write: date, idea, decision, order id, fill, and "open". Say whether this was a sample or a real paper fill: [sample / paper].
+
+--- Review bot: journal the exit ---
+Write one journal line for closing the same paper vertical. Use only these facts.
+Closing order id (last four): [####]  Status: [filled]  Exit fill: [debit, for example 1.05]
+Entry credit was: [2.10]
+Work out the result as (entry credit minus exit debit) times 100, and show the sum.
+Write: date, idea, "exited", order id, fill, result, and "position flat".
+
+--- Strategy bot: explain the closing order ---
+For the AAPL 330/320 bull put I opened (sell to open the 330 put, buy to open the 320 put),
+describe the closing order in plain words, one line per leg, with the position intent for each leg
+(buy to close / sell to close). Say whether the limit is a credit or a debit. Do not place any order.
+
+--- Review bot: the rejected idea ---
+Write one journal line for the AAPL 355 short call, 31 Dec 2026. Risk vetoed it (no shares to cover an assignment).
+Decision: Rejected by me. Order id: none. Fill: none. Note: nothing sent.

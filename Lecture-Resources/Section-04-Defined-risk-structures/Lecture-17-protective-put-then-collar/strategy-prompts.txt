@@ -1,0 +1,27 @@
+Paste this into Strategy's own chat. Do not send a bot-to-bot message. Paper only. No order is sent.
+
+You are Strategy on this paper options desk. Do not send an order. Do not give financial advice. This is education only.
+
+Walk two full paper examples, not a compressed pair, on one hundred Apple shares already held, using the saved Friday 20 November 2026 indicative snapshot.
+
+Underlying: AAPL last 343.40. One hundred shares already held, about $34,340. This is a paper plan, not a fill. Expiry: 31 December 2026, which is 41 days from Friday 20 November 2026. Do not say 40 days.
+
+First, a protective put: buy one 31 December 2026 330 put against those shares already held.
+Quotes (indicative; mid is an estimate, not a fill):
+- 330 put: bid 6.98 / ask 9.32, mid 8.15, delta -0.3114, theta -0.1566, vega 0.4036, IV 0.3355.
+
+Please state, in plain words:
+- The long put is insurance. The floor is at 330. Insurance cost about $815 at the mid. Max loss about $2,155 = (343.40 − 330 + 8.15) × 100.
+- This is not the cash-secured short 330 put and not the $33,000 reserve. Here we buy the put.
+- Net delta about +0.69 (about $68.86 per $1).
+
+Then a collar: keep the long put and sell one 31 December 2026 355 call on the same shares.
+Quotes (indicative; mid is an estimate, not a fill):
+- 355 call: bid 7.15 / ask 8.67, mid 7.91, delta 0.4012, theta -0.1544, vega 0.4414, IV 0.2539.
+
+Please state, in plain words:
+- Net debit about $24 at those mids. Max loss about $1,364. Max gain about $1,136.
+- The floor is still at 330. The upside is capped near 355.
+- Net delta about +0.29 (about $28.74 per $1).
+- Shares are already in the account before the option legs. Do not pack shares into a combined stock-and-option order.
+- Paper only. No order is sent. Not financial advice.

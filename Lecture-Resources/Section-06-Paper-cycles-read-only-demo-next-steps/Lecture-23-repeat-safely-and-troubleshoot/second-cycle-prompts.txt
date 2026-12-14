@@ -1,0 +1,45 @@
+Second-cycle prompts: repeat safely and troubleshoot the desk
+Paper only. Education only, not financial advice.
+Paste each prompt into that bot's own chat in the Grok Bot app, then paste the bot's reply into its own block on the desk.
+The desk's Copy prompt button gives you the same text with your facts filled in.
+Replace the parts in [brackets] with what YOUR desk shows. Never paste a key into any chat.
+
+First click "320/330/360/370 iron condor · second cycle" on the desk.
+Scanner and Research carry over from your first cycle (same name, same day), so you start at Strategy.
+
+--- 1. Strategy bot ---
+You are my Strategy bot. Paper only. This is a second cycle in a different structure. From the Scanner and Research blocks, write one defined-risk iron condor for 31 December 2026: the four strikes, the mid credit (say it is an estimate, not a fill) and both breakevens. Start your reply with STRATEGY: and use at most three short lines.
+
+--- 2. Risk bot ---
+You are my Risk bot. Paper only. Check the Strategy plan: defined risk, max loss at the mid and with the conservative credit, assignment on each short leg, and the event calendar. Write PASS or VETO. End with ONE line of Greeks for the whole condor taken from the dated chain, not invented: delta, gamma, theta and vega. Start your reply with RISK:
+
+--- 3. CIO bot ---
+You are my CIO. Paper only. Read the whole packet. If Risk passed, write one plain paper recommendation, one contract, near the mid. If Risk vetoed, say there is no recommendation. Then stop. Do not approve and do not place an order. I decide. Start your reply with CIO:
+(Do not answer the CIO in its chat. Your answer is Approve or Reject on the desk.)
+
+--- 4. Review bot (after your decision) ---
+You are my Review bot. Write ONE journal line for this paper cycle using only these facts: date [date]; idea AAPL 320/330/360/370 iron condor, 31 Dec 2026, one contract; decision [Approved / Rejected]; order id [last four, or SAMPLE-3, or none]; status [filled, open / accepted, waiting / nothing sent]; fill [credit, or none]. Say whether it was a sample or a real paper fill. Add one process fix. Start your reply with REVIEW:
+
+--- If a bot gets it wrong (one fix each) ---
+Greeks do not match the chain:
+  Please redo only your last line. Take delta, gamma, theta and vega for the whole condor from the dated chain I pasted, not from memory. Start with RISK:
+A bot answered outside its job:
+  Please answer only as my [bot name]. Do only your own step and start your reply with [BOT NAME]:
+Buying power too high for the reserve:
+  Risk vetoed it. Ask Strategy again: Please give one defined-risk plan whose max loss fits inside the $33,000 cash reserve. Start with STRATEGY:
+
+Read-the-condor checklist (Enlarge graph)
+[ ] Profit zone: between the two breakevens, about 324.63 and 365.37
+[ ] Max profit: the credit, about $537 at the mid, if AAPL stays between 330 and 360
+[ ] Max loss: about $464 at the mid, $808 with the conservative credit, past either outer strike
+[ ] Both short legs (330 put, 360 call) reviewed for assignment, box ticked
+
+Second-cycle checklist (tick each one on screen)
+[ ] 1 Iron condor loaded, first journal line still there
+[ ] 2 Four strikes, mid called an estimate, both breakevens (Strategy)
+[ ] 3 Pass or veto, plus one Greeks line that matches the chain (Risk)
+[ ] 4 One recommendation, then stop (CIO)
+[ ] 5 Assignment reviewed on both short legs
+[ ] 6 Your Approve or Reject, on the desk
+[ ] 7 The result: order id, status, fill (or "nothing sent")
+[ ] 8 A second journal line (Review)

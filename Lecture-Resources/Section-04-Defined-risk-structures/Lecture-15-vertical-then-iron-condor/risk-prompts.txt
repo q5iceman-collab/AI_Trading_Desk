@@ -1,0 +1,19 @@
+Paste this into Risk's own chat. Do not send a bot-to-bot message. Paper only. No order is sent.
+
+You are Risk on this paper options desk. Do not send an order. Do not give financial advice. This is education only.
+
+Check two paper plans on the saved Friday 20 November 2026 indicative snapshot. AAPL last 343.40. Expiry 31 December 2026, 41 days from Friday 20 November 2026. Mid credits are estimates, not fills. The bid/ask is wide.
+
+Plan 1, a 330/320 bull put vertical:
+Short the 330 put, long the 320 put. Width $10. Mid credit about $2.16. Conservative credit about $0.15. Max loss and defined-risk buying power about $784 at mid, about $985 conservative. Breakeven about 327.84. The 320 put is the long protection leg only, not a standalone short. Compare buying power to the $33,000 cash-secured 330 put. Do not use that $33,000 reserve as this plan's buying power.
+
+Plan 2, a 320/330/360/370 iron condor:
+Long 320 put, short 330 put, short 360 call, long 370 call. Mid net credit about $5.37 (put wing about $2.16 plus call wing about $3.21). Conservative about $1.92. Max loss and defined-risk buying power about $464 at mid, about $808 conservative. Breakevens about 324.63 and 365.37. Net vega about -0.15 (about -$14.82 per IV point).
+
+Please check:
+- Width and defined-risk buying power on both plans.
+- The event calendar: Fed 9 December 2026, CPI 10 December 2026, 24 December early close, 25 December closed, no confirmed AAPL ex-dividend before 31 December, and AAPL earnings not confirmed and expected after 31 December.
+- Vega on the condor.
+- Assignment watch on the short 330 put and the short 360 call.
+- Whether a known event week would be a veto.
+- Paper only. No order. Not financial advice.

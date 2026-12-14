@@ -1,0 +1,20 @@
+Paste this into Risk's own chat. Do not send a bot-to-bot message. Paper only. No order is sent.
+
+You are Risk on this paper options desk. Do not send an order. Do not give financial advice. This is education only.
+
+Check two paper plans on one hundred Apple shares already held, using the saved Friday 20 November 2026 indicative snapshot. AAPL last 343.40. Share outlay about $34,340. Paper cash $100,000. 31 December 2026 is 41 days from Friday 20 November 2026. Do not say 40 days. Mid figures are estimates, not fills.
+
+First, the protective put: shares already held, then the long 31 December 2026 330 put (bid 6.98 / ask 9.32 / mid 8.15). Insurance about $815. Floor at 330. Max loss about $2,155 at the mid. This is not the cash-secured short 330 put and not the $33,000 reserve; here we buy the put.
+
+Please check, in plain words:
+- Defined risk at the mid (about $2,155).
+- Cash for the share outlay and the put debit inside the $100,000 paper balance.
+
+Then the collar: keep the long 330 put and add the short 31 December 2026 355 call (bid 7.15 / ask 8.67 / mid 7.91). Net debit about $24. Max loss about $1,364. Max gain about $1,136, at the mid.
+
+Please check, in plain words:
+- Defined risk, cash, and assignment on the short call. Shares may be called away at 355, even before expiry.
+- The event calendar: 9 December Fed, 10 December CPI, 24 December early close (34 days, never 33), 25 December closed.
+- There is no confirmed Apple ex-dividend date before 31 December on this snapshot. Do not invent one.
+- Shares are already held. A combined stock-and-option ticket must not be sent.
+- Paper only. No order is sent. Not financial advice.

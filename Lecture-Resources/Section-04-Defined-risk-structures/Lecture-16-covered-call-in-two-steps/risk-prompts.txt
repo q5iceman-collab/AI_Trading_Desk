@@ -1,0 +1,17 @@
+Paste this into Risk's own chat. Do not send a bot-to-bot message. Paper only. No order is sent.
+
+You are Risk on this paper options desk. Do not send an order. Do not give financial advice. This is education only.
+
+Check a paper Apple covered call as two separate steps, not one ticket, using the saved Friday 20 November 2026 indicative snapshot. AAPL last 343.40. Expiry 31 December 2026, 41 days from Friday 20 November 2026. Mid credits are estimates, not fills. The bid/ask is wide.
+
+Step 1: buy one hundred Apple shares at the snapshot last of $343.40, about $34,340. Paper plan, not a fill. Do not treat the $33,000 cash-secured 330-put reserve as this plan's share money.
+
+Step 2: only after those shares are held, sell one 31 December 2026 355 call (bid 7.15 / ask 8.67 / mid 7.91). Upside capped near 355. Mid max gain if called away about $1,951. Mid breakeven about 335.49. Downside is still mostly share risk; the premium cushions the first about $7.91.
+
+Please check:
+- Cash for the share outlay of about $34,340 inside the $100,000 paper balance.
+- That the short 355 call is covered only after those shares are held.
+- Assignment on the short call: the shares may be called away at 355, even before expiry.
+- The event calendar: Fed 9 December 2026, CPI 10 December 2026, 24 December early close, 25 December closed. There is no confirmed Apple ex-dividend date before 31 December on this snapshot; do not invent one. AAPL earnings are not confirmed and are expected after 31 December.
+- Confirm two orders are planned and that a combined stock-and-option ticket must not be sent.
+- Paper only. No order. Not financial advice.

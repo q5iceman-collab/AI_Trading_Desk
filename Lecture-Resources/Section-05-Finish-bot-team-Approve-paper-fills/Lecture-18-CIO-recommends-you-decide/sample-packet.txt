@@ -1,0 +1,28 @@
+Sample shared packet (paper only, education only, not advice)
+This is the packet already loaded on this lesson's desk (desk-lecture-18.zip). Follow the Resource Guide PDF in this folder.
+Quotes: Alpaca indicative options feed and IEX stock quotes, Friday 20 November 2026. Days to expiry: 31 December 2026 = 41 days.
+
+SCANNER (only Scanner writes here)
+AAPL is on the wish list with SPY and QQQ. Flag: IEX ask missing. Use last 343.40.
+
+RESEARCH (only Research writes here)
+AAPL last 343.40. Fed decision Wednesday 9 December 2026. CPI Thursday 10 December 2026. No earnings or ex-dividend confirmed before 31 December 2026.
+
+STRATEGY (only Strategy writes here)
+330/320 bull put, 31 December 2026, 41 days. Mid credit about $2.16 ($216). An estimate, not a fill. Breakeven about 327.84.
+
+RISK (only Risk writes here)
+Defined risk. Max loss and buying power about $784 at mid (about $985 at the conservative credit). Not the $33,000 cash-secured reserve. Watch the Fed and CPI weeks.
+
+CIO (only the CIO writes here)
+Recommendation: paper 330/320 bull put, one contract, near the $2.16 mid. Paper only. Not an order. I stop here. You decide.
+
+YOU: APPROVAL (only you write here)
+[blank]
+Approve and Reject come in a later lesson.
+
+REVIEW (only Review writes here)
+Waiting for the cycle to finish. The journal line comes after the work.
+
+Bot-to-bot: Scanner -> Research -> Strategy -> Risk -> CIO. These messages carry the packet. They do not approve it.
+No keys. No order is sent.
